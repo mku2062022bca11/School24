@@ -1,0 +1,42 @@
+CONTACT FORM FIELDS:
+Full Name: Enter your complete name
+Email Address: Valid email for correspondence
+Phone Number: 10-digit mobile number
+Subject: Purpose of your inquiry
+Message: Detailed message or query
+Preferred Contact Time: Morning / Afternoon / Evening
+Campus Visit Interest: Yes / No
+
+SCHOOL ADDRESS:
+OB365 School
+123 Education Excellence Road
+Knowledge Park, Learning District
+Bangalore, Karnataka - 560001
+India
+
+CONTACT DIRECTORY:
+Principal's Office: +91 80-2345-6789
+Admission Office: +91 80-2345-6790
+Academic Office: +91 80-2345-6791
+Transport Coordinator: +91 80-2345-6792
+Fee & Accounts: +91 80-2345-6793
+IT Support: +91 80-2345-6794
+
+EMAIL CONTACTS:
+General Inquiries: info@futurecbse.edu.in
+Admissions: admissions@futurecbse.edu.in
+Principal: principal@futurecbse.edu.in
+Academic Queries: academics@futurecbse.edu.in
+Transport: transport@futurecbse.edu.in
+Careers: careers@futurecbse.edu.in
+
+OFFICE HOURS:
+Monday to Friday: 8:00 AM - 5:00 PM
+Saturday: 9:00 AM - 2:00 PM
+Sunday: Closed (Emergency contact available)
+
+QR CODES & DOWNLOADS:
+School Mobile App: Quick access to all services
+Virtual Campus Tour: 360-degree facility walkthrough
+Admission Brochure: Comprehensive school information
+Fee Structure PDF: Detailed payment information

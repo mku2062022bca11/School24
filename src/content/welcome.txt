@@ -1,0 +1,23 @@
+HERO SECTION:
+Title: Educating Minds. Inspiring Hearts.
+Subtitle: Where Innovation Meets Excellence in CBSE Education
+Description: Discover a world of limitless possibilities at OB365 School, where cutting-edge technology blends seamlessly with time-tested values to nurture tomorrow's leaders.
+
+STATS:
+Students: 2500
+Teachers: 150
+Awards: 85
+Years of Excellence: 25
+
+BANNER ITEMS:
+- Science Exhibition 2024: Student Innovation Showcase
+- Digital Art Competition: Creative Minds at Work
+- Eco Club Initiative: Green Warriors in Action
+- Robotics Championship: Tech Innovators
+- Cultural Fest 2024: Celebrating Diversity
+- Sports Excellence: Champions in Making
+
+CTA BUTTONS:
+Primary: Explore Our Campus
+Secondary: Schedule a Visit
+Tertiary: Download Prospectus
